@@ -1,0 +1,23 @@
+*.btsnoop
+build/
+.gradle/
+*.iml
+.idea/
+
+# Sauvegardes et versions intermédiaires
+*.old
+*.old1
+*.old2
+*.v0.4
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Android local (chemin SDK spécifique à la machine)
+local.properties
+
+# Artefacts Java/Kotlin
+*.class
+*.dex
